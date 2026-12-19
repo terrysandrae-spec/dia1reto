@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Día 1 · Reto 7 días para una sustentación exitosa</title>
+<meta name="description" content="Empieza hoy el Día 1 del Reto 7 días para una sustentación exitosa: tu mentalidad ganadora, en 20 minutos.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dia1reto.sustentacionexitosa.com/">
+<meta property="og:title" content="Día 1 · Reto 7 días para una sustentación exitosa">
+<meta property="og:description" content="Empieza hoy tu primera misión: tu mentalidad ganadora para tu sustentación.">
+<meta property="og:image" content="https://dia1reto.sustentacionexitosa.com/portada.png">
+<meta property="og:image:secure_url" content="https://dia1reto.sustentacionexitosa.com/portada.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="600">
+<meta property="og:image:height" content="600">
+<meta property="og:image:alt" content="Reto 7 días para una sustentación exitosa">
+<meta property="og:locale" content="es_PE">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://dia1reto.sustentacionexitosa.com/portada.png">
+<link rel="icon" type="image/png" href="portada.png">
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@400;600;700;800&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<style>
+/*
+VOICE: cálida, cercana, de entrenadora; Sandra te acompaña día a día.
+IDEA: una carrera de 7 estaciones: el tesista entrena como maratonista hasta su meta.
+PICTURE: el camino de la maratón con 7 estaciones y bandera de meta.
+COLOUR and TYPE: crema, turquesa, dorado y azul marino de la marca; Baloo 2 + Nunito, firma en Caveat.
+LAYOUT: tipo app, primero celular; menú inferior Mapa · Hoy · Mi cuaderno.
+*/
+:root{--tq:#1B9C9C;--tqd:#127373;--gd:#F5A623;--nv:#16324F;--cr:#FFF8E7;--mt:#E8F5F3;--bd:#EED9AE;--ink:#16324F;--soft:#5b6b7d;color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html,body{background:var(--cr);color:var(--ink)}
+body{margin:0;font:16px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip;padding-bottom:96px}
+h1,h2,h3,.baloo{font-family:'Baloo 2',Nunito,sans-serif;line-height:1.1;text-wrap:balance}
+.wrap{max-width:860px;margin:0 auto;padding:0 18px}
+.card{background:#fff;border:1.5px solid var(--bd);border-radius:22px;padding:20px;box-shadow:0 6px 22px -14px rgba(22,50,79,.35)}
+.pill{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:4px 12px;font-weight:800;font-size:13px;white-space:nowrap}
+.p-men{background:#d7eded;color:var(--tqd)}.p-ent{background:#fdeccb;color:#8a5a00}.p-eq{background:var(--mt);color:var(--tq)}
+.num{flex:none;width:32px;height:32px;border-radius:50%;background:var(--gd);color:#fff;font-weight:800;display:grid;place-items:center;font-family:'Baloo 2'}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:10px 20px;border-radius:999px;font-weight:800;border:0;cursor:pointer;transition:transform .15s,box-shadow .15s;text-decoration:none;font-size:16px}
+.btn:active{transform:scale(.97)}
+.btn-tq{background:var(--tq);color:#fff;box-shadow:0 8px 18px -10px var(--tq)}
+.btn-gd{background:var(--gd);color:#fff;box-shadow:0 8px 18px -10px var(--gd)}
+.btn-ol{background:#fff;color:var(--nv);border:1.5px solid var(--bd)}
+.btn-sm{min-height:38px;padding:6px 14px;font-size:14px}
+.btn[disabled]{opacity:.45;cursor:not-allowed}
+button:focus-visible,a:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px solid var(--gd);outline-offset:2px}
+label.f{display:block;font-weight:800;margin:14px 0 6px;font-size:15px}
+textarea,input[type=text],input[type=number]{width:100%;font:16px/1.5 Nunito,sans-serif;border:1.5px solid #e6dcc6;border-radius:14px;padding:10px 14px;background:#fffdf8;color:var(--ink)}
+textarea{min-height:76px;resize:vertical}
+textarea:focus,input:focus{border-color:var(--tq);background:#fff;outline:none}
+.ej{background:var(--mt);border-radius:14px;padding:10px 14px;font-size:14.5px;color:#1f4b4b;margin-top:6px}
+.ej b{color:var(--tqd)}
+.tag-ej{display:inline-block;font-size:12px;font-weight:800;background:#fff;color:var(--tqd);border-radius:999px;padding:1px 10px;margin-bottom:4px}
+.aja{background:linear-gradient(135deg,#fff3d6,#fff);border:1.5px dashed var(--gd);border-radius:18px;padding:16px 18px}
+.quote{font-family:Caveat,cursive;font-size:26px;line-height:1.2;color:var(--tqd)}
+.muted{color:var(--soft)}
+.blob{position:absolute;border-radius:50%;filter:blur(40px);opacity:.55;animation:float 14s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(30px,-20px) scale(1.1)}}
+.nav{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1.5px solid var(--bd);display:flex;justify-content:center;z-index:40;padding-bottom:env(safe-area-inset-bottom)}
+.nav button{flex:1;max-width:200px;background:none;border:0;padding:10px 4px 12px;font-weight:800;color:var(--soft);display:flex;flex-direction:column;align-items:center;gap:2px;font-size:13px;cursor:pointer}
+.nav button.on{color:var(--tq)}
+.nav svg{width:24px;height:24px}
+.wa{background:#25a35a;color:#fff;border-radius:999px;padding:12px 22px;font-weight:800;display:inline-flex;gap:8px;align-items:center;box-shadow:0 10px 24px -12px rgba(0,0,0,.4);text-decoration:none;font-size:16px;min-height:48px}
+.wa svg{width:22px;height:22px}
+.cat{position:relative;overflow:hidden;border-radius:28px;padding:28px 22px;background:linear-gradient(150deg,#E8F5F3 0%,#fff 48%,#FFF3D6 100%);border:1.5px solid var(--bd);box-shadow:0 14px 34px -22px rgba(22,50,79,.45)}
+.cat .glow{position:absolute;border-radius:50%;filter:blur(36px);opacity:.5;pointer-events:none}
+.cat-col{background:#fff;border:1.5px solid #f0e4c8;border-radius:20px;padding:16px}
+.cat-item{display:flex;gap:10px;align-items:flex-start;padding:7px 0;font-weight:700;font-size:15px;line-height:1.35}
+.cat-item+.cat-item{border-top:1px dashed #efe5cf}
+.cat-ic{flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;color:#fff}
+.cat-ic svg{width:14px;height:14px}
+.sese{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px;font-weight:800;font-size:13px}
+.aviso{border:2px solid var(--gd);background:linear-gradient(135deg,#FFF3D6,#fff);border-radius:22px;padding:16px 18px;display:flex;gap:14px;align-items:flex-start}
+.aviso .ic{flex:none;width:44px;height:44px;border-radius:50%;background:var(--gd);color:#fff;display:grid;place-items:center;font-family:'Baloo 2';font-weight:800;font-size:20px}
+.dayrow{display:flex;gap:12px;align-items:flex-start;padding:12px 0}
+.dayrow+.dayrow{border-top:1px dashed #efe5cf}
+.chip-ok{background:var(--mt);color:var(--tqd)}.chip-lock{background:#f3ecdb;color:#8a6a2a}
+.paso{border-radius:18px;padding:14px;text-align:center}
+.catlink{display:flex;align-items:center;gap:14px;max-width:440px;margin:0 auto;background:#fff;border:2px solid #EED9AE;border-radius:22px;padding:18px 18px;text-decoration:none;color:var(--nv);box-shadow:0 10px 24px -20px rgba(22,50,79,.45);transition:transform .15s,box-shadow .15s}
+.catlink:hover{transform:translateY(-2px);box-shadow:0 14px 28px -18px rgba(22,50,79,.5)}
+.catlink-ic{flex:none;width:54px;height:54px;border-radius:16px;background:#EEF3E8;display:grid;place-items:center;font-size:26px}
+.catlink-tx{flex:1;display:flex;flex-direction:column;gap:2px}
+.catlink-eb{font-weight:800;color:var(--tqd);font-size:13px;line-height:1.3}
+.catlink-t{font-family:'Baloo 2',Nunito,sans-serif;font-weight:700;font-size:19px;line-height:1.2;color:var(--nv)}
+.catlink-btn{flex:none;background:var(--tq);color:#fff;font-weight:800;font-size:15px;border-radius:999px;padding:7px 16px;white-space:nowrap}
+@media(max-width:480px){.catlink{gap:12px;padding:12px 14px}.catlink-ic{width:46px;height:46px;font-size:22px;border-radius:14px}.catlink-eb{font-size:12px}.catlink-t{font-size:16.5px}.catlink-btn{font-size:14px;padding:6px 12px}}
+.btn-cat{background:linear-gradient(135deg,var(--tq),var(--tqd));color:#fff;box-shadow:0 10px 22px -10px var(--tqd);padding:12px 26px;font-size:16px}
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;padding:4px 0 8px}
+.steps button{border:1.5px solid var(--bd);background:#fff;border-radius:16px;padding:8px 4px;font-weight:800;font-size:12px;line-height:1.15;color:var(--soft);cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center;min-height:62px}
+.steps button i{font-style:normal;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:#f3ecdb;color:var(--nv);font-size:13px}
+.steps button.on{background:var(--nv);color:#fff;border-color:var(--nv)}
+.steps button.on i{background:var(--gd);color:#fff}
+.steps button.ok{border-color:var(--tq);color:var(--tqd)}
+.steps button.ok i{background:var(--tq);color:#fff}
+@media(min-width:600px){.steps button{font-size:13.5px;flex-direction:row;justify-content:center;min-height:46px;border-radius:999px}}
+.chk{display:flex;gap:12px;align-items:flex-start;padding:12px 14px;border-radius:14px;border:1.5px solid #eee3cc;background:#fff;cursor:pointer;margin-bottom:8px;font-weight:700}
+.chk input{width:22px;height:22px;accent-color:var(--tq);flex:none;margin-top:1px}
+.chk.done{background:var(--mt);border-color:#bfe3df}
+.face{background:#fff;border:2px solid #eee3cc;border-radius:16px;padding:8px 4px;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:2px;font-size:12px;font-weight:800;color:var(--soft)}
+.face.on{border-color:var(--tq);background:var(--mt);color:var(--tqd)}
+.face svg{width:40px;height:40px}
+.sem button{border:1.5px solid #e3dccb;border-radius:999px;padding:6px 12px;font-weight:800;font-size:13px;background:#fff;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.dot{width:12px;height:12px;border-radius:50%;display:inline-block}
+.sem button.on.g{background:#e3f4ea;border-color:#3aa66b;color:#1f6e43}
+.sem button.on.y{background:#fff3d1;border-color:var(--gd);color:#8a5a00}
+.sem button.on.n{background:#eef0f3;border-color:#8b97a5;color:#4a5765}
+.timer{font-family:'Baloo 2';font-weight:800;font-variant-numeric:tabular-nums;font-size:22px;color:var(--nv);white-space:nowrap}
+.bar{height:10px;border-radius:999px;background:#f1ead8;overflow:hidden}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--tq),var(--gd));border-radius:999px;transition:width .4s}
+mark.ok{background:#c9ece6;color:var(--tqd);padding:0 3px;border-radius:5px}
+.modal{position:fixed;inset:0;background:rgba(22,50,79,.45);z-index:60;display:grid;place-items:center;padding:18px}
+.badge svg{filter:drop-shadow(0 8px 14px rgba(22,50,79,.2))}
+.breath{width:180px;height:180px;margin:10px auto;border-radius:50%;background:radial-gradient(circle at 35% 30%,#7fd3cc,var(--tq));display:grid;place-items:center;color:#fff;font-family:'Baloo 2';font-weight:800;font-size:22px;transform:scale(.6);box-shadow:0 0 0 14px rgba(27,156,156,.12)}
+.rub button{width:40px;height:40px;border-radius:50%;border:1.5px solid var(--bd);background:#fff;font-weight:800;cursor:pointer}
+.rub button.on{background:var(--gd);border-color:var(--gd);color:#fff}
+.grid2{display:grid;gap:14px}
+@media(min-width:760px){.grid2{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}}
+.lock{opacity:.55}
+details>summary{cursor:pointer;font-weight:800;color:var(--tqd);list-style:none}
+details>summary::-webkit-details-marker{display:none}
+#confetti{position:fixed;inset:0;pointer-events:none;z-index:70}
+.fade{animation:fade .35s ease}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.blob,.fade{animation:none}}
+.nb-sec{break-inside:avoid;margin-bottom:16px}
+.print-only{display:none}
+@media print{
+  body{background:#fff!important;color:#000!important;padding:0}
+  .nav,.wa,.no-print,#confetti{display:none!important}
+  .print-only{display:block}
+  .card{box-shadow:none;border:1px solid #999;border-radius:8px}
+  *{color:#000!important;background:#fff!important}
+  .wrap{max-width:none}
+}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<canvas id="confetti"></canvas>
+
+<nav class="nav no-print" id="nav" hidden>
+  <button data-go="inicio" aria-label="Inicio"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h5v-6h4v6h5V10"/></svg>Inicio</button>
+  <button data-go="mapa" aria-label="Mapa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2z"/><path d="M9 4v14M15 6v14"/></svg>Mapa</button>
+  <button data-go="hoy" aria-label="Día 1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Día 1</button>
+  <button data-go="oferta" aria-label="Reto completo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V4"/><path d="M5 4h12l-3 4 3 4H5"/></svg>Reto completo</button>
+</nav>
+
+<script>
+{
+/* ============ CONFIGURACIÓN (Sandra: cambia aquí) ============ */
+const CONFIG = {
+  // Número de WhatsApp con código de país, sin + ni espacios (ej. "51987654321").
+  // Si lo dejas vacío, los botones usan el enlace general de abajo (sin mensaje escrito).
+  waNumero: "",
+  waGeneral: "https://wa.link/hrvbo9",
+  // Botón «Escríbeme por WhatsApp» del pie de página
+  waEscribeme: "https://wa.link/k70568",
+  // URL de tu foto (cuadrada). Vacío = círculo con tu inicial.
+  fotoSandra: "",
+  // Enlaces opcionales a las otras herramientas del Kit (vacío = botón a WhatsApp).
+  linkPlanificador: "",
+  linkRutaSese: "",
+  // Precio del Reto completo
+  precioPE: "S/20",
+  precioOtros: "US$7"
+};
+
+/* ============ DATOS: tesis de ejemplo y banco ============ */
+const EJ={},MAPA=[],BANCO=[],INESPERADAS=[];
+
+/* ============ LOS 7 DÍAS ============ */
+const PASO = {men:["Mentalidad","p-men"],ent:["Entrenamiento","p-ent"],eq:["Equipo","p-eq"]};
+const DIAS = [
+ {n:1,t:"Tu mentalidad ganadora",paso:"men",ins:"Mente de corredora",min:20,teaser:"Cambias el pensamiento que más te preocupa por uno que te sirve y armas tu hoja ganadora.",
+  frase:"No se trata de hacerlo perfecto, se trata de no soltar.",
+  clase:`<p>¿Te ha pasado que te compras unas zapatillas rojas… y de pronto las ves en todas partes? En la calle, en el micro, en la universidad. No es que antes no existieran: es que ahora <b>tu cabeza las busca</b>.</p>
+  <p>¿Ves? <b>En lo que te enfocas, se expande.</b> Con tu sustentación pasa igual. Si te enfocas en «me voy a quedar en blanco», tu cabeza empieza a buscar pruebas de eso. Pero si te enfocas en todo lo que ya lograste, tu cabeza busca calma.</p>
+  <p>Y aquí está la cadena que lo explica todo:</p>
+  <div class="flex flex-wrap items-center gap-2 my-3 font-extrabold"><span class="pill p-men">Lo que piensas</span>→<span class="pill p-ent">Lo que sientes</span>→<span class="pill p-eq">Lo que haces</span></div>
+  <p>Si cambias el primer eslabón, cambia todo lo demás. Hoy vamos a trabajar justo ahí.</p>`,
+  aja:"Nadie conoce tu tesis mejor que tú. El jurado la leyó unos días; tú viviste con ella meses.",
+  comp:["Tengo mi hoja ganadora","Cambié mi pensamiento principal","Lo leí en voz alta"],
+  extra:"Grábate un audio de 30 segundos diciendo por qué te ganaste esta sustentación, y escúchalo antes de entrar.",
+  msg:"¡Día 1 cumplido! Ya diste el paso más difícil: empezar ✨",
+  manana:"Mañana vas a ver tu tesis como una película: con inicio, conflicto y final. Y vas a poder contarla en 3 frases.",
+  prod:{tool:["Elimina los nervios en tu sustentación","Diario de una sustentación exitosa"],serv:"Sesión personalizada",wa:"Hola, vengo del Reto 7 días y quiero una sesión personalizada"}},
+ {n:2,t:"Entiende tu tesis como una historia",paso:"ent",ins:"Hilo conductor",min:30,teaser:"Tu tesis como una película: la cuentas en 3 frases, sin leer, y revisas que tu hilo conductor no se rompa."},
+ {n:3,t:"Qué decir: tu inicio, tu orden y tu cierre",paso:"ent",ins:"Primera impresión",min:30,teaser:"Lo que más recuerda el jurado: cómo empiezas y cómo terminas, y cuánto tiempo darle a cada parte."},
+ {n:4,t:"Preguntas del jurado I",paso:"ent",ins:"Al volante",min:35,teaser:"Dejas de ir de copiloto: practicas en voz alta tus primeras 9 preguntas, con su respuesta modelo."},
+ {n:5,t:"Preguntas del jurado II y la pregunta inesperada",paso:"ent",ins:"Sin quedarme en blanco",min:35,teaser:"Resultados, conclusiones, la repregunta y qué hacer cuando no sabes qué responder."},
+ {n:6,t:"Tus diapositivas, tu voz y tu ensayo general",paso:"ent",ins:"Ensayo general",min:40,teaser:"Revisas tus diapositivas, cuidas tu voz y haces tu ensayo general, como se ensaya una carrera de verdad."},
+ {n:7,t:"Simulacro final y tu plan de 72 horas",paso:"eq",ins:"Lista para la meta",min:40,teaser:"Tu simulacro completo, tu equipo listo, tu plan para los últimos 3 días y tu certificado de reto cumplido."}
+];
+
+/* ============ ESTADO (se guarda en el navegador) ============ */
+const KEY="reto7dia1_v1";
+let S;
+const blank=()=>({nombre:"",inicio:null,dias:{},q:{},f:{},fin:null});
+try{S=JSON.parse(localStorage.getItem(KEY))||blank()}catch(e){S=blank()}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const D=n=>(S.dias[n]=S.dias[n]||{done:false,fecha:null,mood:null,checks:[],extra:false,adelantar:false});
+const hoyStr=()=>new Date().toISOString().slice(0,10);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const F=id=>S.f[id]||"";
+
+function estado(n){
+  if(!S.inicio) return "lock";
+  if(D(n).done) return "done";
+  if(n===1) return "open";
+  return "lock";
+  const prev=D(n-1);
+  if(!prev.done) return "lock";
+  if(prev.fecha<hoyStr()||D(n).adelantar) return "open";
+  return "manana";
+}
+const hoyN=()=>{for(let i=1;i<=7;i++){if(estado(i)!=="done")return i}return 7};
+const hechos=()=>DIAS.filter(d=>D(d.n).done).length;
+
+/* ============ WHATSAPP ============ */
+const waUrl=msg=>CONFIG.waNumero?`https://wa.me/${CONFIG.waNumero}?text=${encodeURIComponent(msg)}`:CONFIG.waGeneral;
+const WA_SVG='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3c.2-.6.2-1.1.1-1.2l-.5-.3z"/></svg>';
+const CHK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg>';
+const CAT_GUIAS=["Megapack Sustentación Exitosa","CLARA, tu entrenadora para practicar las preguntas del jurado","Diario de una sustentación exitosa","Elimina los nervios en tu sustentación","Cómo evitar quedarte en blanco","Técnicas de oratoria para lucirte frente al jurado"];
+const CAT_SERV=["Sesión personalizada","Balotario personalizado con preguntas de tu propia tesis","Guion personalizado de tu exposición","Diapositivas personalizadas","Preparación integral para tu sustentación"];
+const catFooter=()=>`<section class="wrap no-print" style="padding-top:48px">
+ <a class="catlink" href="https://soluciones.sustentacionexitosa.com" target="_blank" rel="noopener">
+  <span class="catlink-ic" aria-hidden="true">📚</span>
+  <span class="catlink-tx"><span class="catlink-eb">Catálogo para tu sustentación con el Método SESE</span><span class="catlink-t">Todo lo que necesitas para tu sustentación</span></span>
+  <span class="catlink-btn">Ver →</span>
+ </a>
+</section>`;
+const waFooter=()=>`<div class="wrap no-print text-center" style="padding-top:44px;padding-bottom:28px"><p class="muted text-sm font-bold" style="margin-bottom:12px">¿Tienes alguna duda?</p><a class="wa" href="${CONFIG.waEscribeme}" target="_blank" rel="noopener">${WA_SVG}<span>Escríbeme por WhatsApp</span></a></div>`;
+
+/* ============ PIEZAS VISUALES ============ */
+const avatar=(s=64)=>CONFIG.fotoSandra?`<img src="${esc(CONFIG.fotoSandra)}" alt="Sandra" style="width:${s}px;height:${s}px" class="rounded-full object-cover border-4 border-white shadow">`
+ :`<div style="width:${s}px;height:${s}px;font-size:${s*.45}px;background:linear-gradient(135deg,var(--tq),var(--tqd))" class="rounded-full grid place-items-center text-white baloo font-extrabold border-4 border-white shadow flex-none">S</div>`;
+const ICON={
+ 1:'<path d="M32 18c-7 0-12 5-12 11 0 4 2 7 5 9v5h14v-5c3-2 5-5 5-9 0-6-5-11-12-11z" fill="#fff"/><path d="M27 47h10M29 51h6" stroke="#fff" stroke-width="3" stroke-linecap="round"/>',
+ 2:'<path d="M16 40c6-14 12 6 18-8s12 4 14-6" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/><circle cx="16" cy="40" r="4" fill="#fff"/><circle cx="48" cy="26" r="4" fill="#fff"/>',
+ 3:'<path d="M17 20h30a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4H30l-9 7v-7h-4a4 4 0 0 1-4-4V24a4 4 0 0 1 4-4z" fill="#fff"/><path d="M22 29h20M22 34h12" stroke="#F5A623" stroke-width="3" stroke-linecap="round"/>',
+ 4:'<circle cx="32" cy="32" r="15" fill="none" stroke="#fff" stroke-width="4"/><circle cx="32" cy="32" r="4" fill="#fff"/><path d="M17 32h11M36 32h11M32 36v11" stroke="#fff" stroke-width="4"/>',
+ 5:'<path d="M32 15c-7 0-12 5-12 12 0 9 12 22 12 22s12-13 12-22c0-7-5-12-12-12z" fill="#fff"/><circle cx="32" cy="27" r="5" fill="#F5A623"/>',
+ 6:'<rect x="26" y="14" width="12" height="22" rx="6" fill="#fff"/><path d="M20 30a12 12 0 0 0 24 0M32 42v7M25 49h14" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/>',
+ 7:'<path d="M22 50V15" stroke="#fff" stroke-width="4" stroke-linecap="round"/><path d="M22 16h22l-5 7 5 7H22z" fill="#fff"/>'
+};
+const badge=(n,sz=88,on=true)=>{const c=n===1?"#127373":n===7?"#1B9C9C":"#F5A623";return `<svg viewBox="0 0 64 64" width="${sz}" height="${sz}" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="${on?c:"#d9d4c7"}"/><circle cx="32" cy="32" r="25.5" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="1.5" stroke-dasharray="3 3"/>${ICON[n]}</svg>`};
+const FACES=[["Muy mal",-7,"#8b97a5"],["Mal",-3,"#9fb0c0"],["Regular",0,"#F5A623"],["Bien",4,"#1B9C9C"],["Genial",8,"#127373"]];
+const face=(i)=>{const [l,m,c]=FACES[i];return `<svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="18" fill="${c}"/><circle cx="14" cy="16" r="2.4" fill="#fff"/><circle cx="26" cy="16" r="2.4" fill="#fff"/><path d="M12 ${26-m/3} Q20 ${26+m} 28 ${26-m/3}" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/></svg>`};
+
+/* ============ CAMPOS ============ */
+function campo(id,label,ph,ej,rows=3){
+  return `<label class="f" for="f_${id}">${label}</label>
+  <textarea id="f_${id}" data-f="${id}" rows="${rows}" placeholder="${esc(ph||"")}">${esc(F(id))}</textarea>
+  ${ej?`<details class="mt-1"><summary class="text-sm">Ver ejemplo →</summary><div class="ej"><span class="tag-ej">Tesis de ejemplo</span><br>${ej}</div></details>`:""}`;
+}
+function pasos(list){return `<ol class="grid gap-3 my-3">${list.map((p,i)=>`<li class="flex gap-3"><span class="num">${String.fromCharCode(97+i)}</span><span class="pt-1">${p}</span></li>`).join("")}</ol>`}
+
+/* ============ TEMPORIZADOR ============ */
+const timers={};
+function timerHTML(id,seg,label){const t=timers[id];const v=t?t.v:seg;return `<div class="flex items-center gap-3 flex-wrap"><span class="timer" id="tm_${id}">${fmt(v)}</span><button class="btn btn-sm btn-tq" data-timer="${id}" data-seg="${seg}">${t&&t.run?"Pausar":(label||"Empezar")}</button><button class="btn btn-sm btn-ol" data-treset="${id}" data-seg="${seg}">Reiniciar</button></div>`}
+const fmt=s=>{const a=Math.abs(s);return `${s<0?"+":""}${Math.floor(a/60)}:${String(a%60).padStart(2,"0")}`};
+function toggleTimer(id,seg,btn){
+  let t=timers[id];
+  if(!t){t=timers[id]={v:seg,run:false,up:seg===0}}
+  if(t.run){clearInterval(t.h);t.run=false;btn.textContent="Seguir";return}
+  t.run=true;btn.textContent="Pausar";
+  t.h=setInterval(()=>{t.v+=t.up?1:-1;const el=document.getElementById("tm_"+id);if(el){el.textContent=fmt(t.v);if(!t.up&&t.v<=0)el.style.color="#8a5a00"}
+    if(!t.up&&t.v===0){const b=document.querySelector(`[data-timer="${id}"]`);}
+  },1000);
+  const q=document.querySelector(`[data-modelo="${id}"]`);if(q)q.disabled=false;
+  if(id.startsWith("q_")){const k=id.slice(2);S.q[k]=S.q[k]||{};S.q[k].pr=true;save()}
+}
+function resetTimer(id,seg){const t=timers[id];if(t){clearInterval(t.h)}timers[id]={v:seg,run:false,up:seg===0};const el=document.getElementById("tm_"+id);if(el){el.textContent=fmt(seg);el.style.color=""}const b=document.querySelector(`[data-timer="${id}"]`);if(b)b.textContent="Empezar"}
+
+/* ============ TARJETA DE PREGUNTA ============ */
+function qCard(item,{n,inesp=false,key}={}){
+  const k=key||item.id;const st=S.q[k]||{};
+  const L=st.luz||"n";
+  return `<div class="card fade" style="padding:16px">
+   <div class="flex items-start gap-3"><span class="num">${n??"?"}</span><div class="flex-1">
+     ${item.parte?`<div class="text-xs font-extrabold muted">${item.parte}</div>`:`<div class="text-xs font-extrabold" style="color:#8a5a00">Pregunta inesperada</div>`}
+     <p class="font-extrabold text-[17px] leading-snug">«${esc(item.q)}»</p></div></div>
+   <div class="mt-3">${timerHTML("q_"+k,60,"Responder en voz alta (1 min)")}</div>
+   <details class="mt-2"><summary class="text-sm">Anotar mi respuesta, en mis palabras</summary><textarea data-qn="${k}" rows="3" class="mt-2" placeholder="Escribe aquí tu respuesta para tu tesis">${esc(st.nota||"")}</textarea></details>
+   <div class="mt-3 flex flex-wrap gap-2 items-center">
+     <button class="btn btn-sm btn-ol" data-modelo="q_${k}" ${st.pr?"":"disabled"} data-show="${k}">Ver respuesta modelo</button>
+     ${st.pr?"":`<span class="text-xs muted">Primero practica en voz alta ✨</span>`}
+   </div>
+   <div id="am_${k}" class="ej mt-2" hidden><span class="tag-ej">Tesis de ejemplo</span><br>«${esc(item.a)}»</div>
+   ${inesp?"":`<div class="sem flex flex-wrap gap-2 mt-3" role="group" aria-label="Semáforo">
+     <button class="g ${L==="g"?"on":""}" data-luz="g" data-k="${k}"><i class="dot" style="background:#3aa66b"></i>Verde: sin leer</button>
+     <button class="y ${L==="y"?"on":""}" data-luz="y" data-k="${k}"><i class="dot" style="background:var(--gd)"></i>Amarillo: con dudas</button>
+     <button class="n ${L==="n"?"on":""}" data-luz="n" data-k="${k}"><i class="dot" style="background:#8b97a5"></i>Gris: aún no</button></div>`}
+  </div>`;
+}
+const banco=d=>BANCO.filter(b=>b.dia<=d);
+const verdes=list=>list.filter(b=>(S.q[b.id]||{}).luz==="g").length;
+function semResumen(list){const g=verdes(list),y=list.filter(b=>(S.q[b.id]||{}).luz==="y").length;return `<div class="flex flex-wrap gap-3 text-sm font-extrabold"><span><i class="dot" style="background:#3aa66b"></i> ${g} en verde</span><span><i class="dot" style="background:var(--gd)"></i> ${y} en amarillo</span><span><i class="dot" style="background:#8b97a5"></i> ${list.length-g-y} en gris</span></div>`}
+function bancoPractica(list,titulo,abierto){
+  return `<details class="card" ${abierto?"open":""}><summary class="flex items-center justify-between gap-3"><span class="baloo text-xl">${titulo}</span><span class="pill p-eq">${list.length} preguntas</span></summary>
+  <p class="muted mt-2 text-sm">Una por una, en voz alta y con el temporizador. Empieza por las amarillas y grises.</p><div class="my-3">${semResumen(list)}</div>
+  <div class="grid gap-3">${list.map((b,i)=>qCard(b,{n:i+1})).join("")}</div></details>`;
+}
+
+/* ============ MISIONES (bloque 3) ============ */
+const MISION={
+ 1:()=>`${pasos(["Escribe en una línea lo que más te preocupa de tu sustentación.","Escribe el pensamiento que hay detrás y cámbialo por uno que te sirva.","Sube tu escalera: escribe 5 cosas que lograste para llegar hasta aquí.","Completa: «Mi tesis trata de...».","Léelo todo en voz alta. Eso es tu hoja ganadora."])}
+  <div class="card">
+   ${campo("d1_preoc","a · Lo que más me preocupa","Por ejemplo: quedarme en blanco…","Quedarme en blanco cuando me pregunten por la estadística.",2)}
+   ${campo("d1_pens","b · El pensamiento que hay detrás","Por ejemplo: tengo que saberlo todo","Tengo que saberlo todo.",2)}
+   ${campo("d1_nuevo","b · Mi nuevo pensamiento, el que me sirve","Por ejemplo: el jurado busca que sepa lo que hice y por qué","El jurado busca que sepa lo que hice y por qué.",2)}
+   <label class="f">c · Mi escalera: 5 cosas que logré</label>
+   <div class="grid gap-2">${[1,2,3,4,5].map(i=>`<div class="flex items-center gap-2" style="padding-left:${(i-1)*10}px"><span class="num" style="width:26px;height:26px;font-size:13px">${i}</span><input type="text" data-f="d1_log${i}" value="${esc(F("d1_log"+i))}" placeholder="Escalón ${i}"></div>`).join("")}</div>
+   <details class="mt-1"><summary class="text-sm">Ver ejemplo →</summary><div class="ej"><span class="tag-ej">Tesis de ejemplo</span><br>Elegí mi tema y lo sostuve · Apliqué mi cuestionario a 108 colaboradores · Procesé mis datos y entendí mis tablas · Levanté las observaciones de mi asesor · Tengo mi visto bueno para sustentar</div></details>
+   ${campo("d1_trata","d · Mi tesis trata de...","Mi tesis trata de…","Mi tesis trata de la relación entre el teletrabajo y la productividad laboral en los colaboradores de una empresa de servicios de Lima.",2)}
+  </div>
+  <div class="card mt-4" style="background:linear-gradient(135deg,#fff,#FFF8E7)"><div class="flex items-center justify-between gap-2 flex-wrap"><h3 class="text-xl">e · Mi hoja ganadora</h3><button class="btn btn-sm btn-gd" data-act="hoja">Armar mi hoja</button></div><div id="hoja" class="mt-2">${hojaHTML()}</div></div>`,
+};
+function lista(id,items){const v=S.f[id]||[];return items.map((t,i)=>`<label class="chk ${v[i]?"done":""}"><input type="checkbox" data-lst="${id}" data-i="${i}" ${v[i]?"checked":""}><span>${t}</span></label>`).join("")}
+function rubrica(id){const v=S.f[id]||{};const C=["Tiempo","Claridad","Voz","Mirada","Dominio"];const vals=C.map(c=>v[c]).filter(Boolean);
+ return `<div class="grid gap-3 mt-3">${C.map(c=>`<div class="flex items-center justify-between gap-3 flex-wrap"><b>${c}</b><div class="rub flex gap-2">${[1,2,3,4,5].map(n=>`<button class="${v[c]===n?"on":""}" data-rub="${id}" data-c="${c}" data-v="${n}" aria-label="${c} ${n}">${n}</button>`).join("")}</div></div>`).join("")}</div>
+ <p class="mt-3 font-extrabold" style="color:var(--tqd)">${vals.length?`Tu promedio: ${(vals.reduce((a,b)=>a+b,0)/vals.length).toFixed(1)} de 5`:"Marca cada punto para ver tu promedio"}</p>`}
+function repartoHTML(tot,P){return P.map(([n,p])=>{const s=Math.round(tot*60*p/100);return `<div><div class="flex justify-between text-sm font-extrabold"><span>${n}</span><span class="timer" style="font-size:15px">${fmt(s)}</span></div><div class="bar"><i style="width:${p*4}%"></i></div></div>`}).join("")}
+function hojaHTML(){const l=[1,2,3,4,5].map(i=>F("d1_log"+i)).filter(Boolean);
+ if(!F("d1_nuevo")&&!l.length&&!F("d1_trata"))return `<p class="muted text-sm">Cuando llenes tus campos, toca «Armar mi hoja» y léela en voz alta.</p>`;
+ return `<div class="quote">${esc(F("d1_nuevo")||"…")}</div>${l.length?`<p class="font-extrabold mt-3">Lo que ya logré:</p><ul class="list-disc pl-6">${l.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:""}${F("d1_trata")?`<p class="mt-3"><b>${esc(F("d1_trata"))}</b></p>`:""}<p class="quote mt-3" style="font-size:22px;color:var(--gd)">Nadie conoce mi tesis mejor que yo.</p>`}
+function shuffle(a){a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function pickInesp(d,n){if(!S.f["in"+d]){S.f["in"+d]=shuffle(INESPERADAS.map((_,i)=>i)).slice(0,n);save()}return S.f["in"+d].map(i=>INESPERADAS[i])}
+function pickSim(){if(!S.f.sim){S.f.sim={b:shuffle(BANCO.map(b=>b.id)).slice(0,5),i:Math.floor(Math.random()*INESPERADAS.length)};save()}return [...S.f.sim.b.map(id=>BANCO.find(b=>b.id===id)),INESPERADAS[S.f.sim.i]]}
+
+/* ============ PANTALLAS ============ */
+const app=document.getElementById("app");
+let view="bienvenida",diaN=1,bloque=0,prodCerrado={};
+
+function render(){
+  document.getElementById("nav").hidden=!S.inicio;
+  document.querySelectorAll(".nav button").forEach(b=>b.classList.toggle("on",(b.dataset.go==="hoy"&&view==="dia")||(b.dataset.go==="inicio"&&view==="bienvenida")||b.dataset.go===view));
+  app.innerHTML=({bienvenida:vBienvenida,mapa:vMapa,dia:vDia,oferta:vOferta})[view]()+catFooter()+waFooter();
+  window.scrollTo({top:0,behavior:"instant"});
+}
+function go(v,n){
+  if(v==="hoy"){diaN=1;v="dia";bloque=D(1).done?4:0}
+  if(!["inicio","bienvenida","mapa","dia","oferta"].includes(v))v="mapa";
+  if(v==="inicio")v="bienvenida";
+  if(v==="dia"&&n){diaN=n;bloque=0}
+  if(!S.inicio)v="bienvenida";
+  view=v;try{history.replaceState(null,"","#"+(v==="dia"?"dia-"+diaN:v==="bienvenida"?"inicio":v))}catch(e){}
+  render();
+}
+
+function vBienvenida(){
+  const B=[["Calentamiento","1 min","Una frase para tu mentalidad y cómo llegas hoy."],["La mini clase","3 a 5 min","Una analogía de la vida diaria con su momento ajá."],["Tu misión","15 a 30 min","La tarea práctica, paso a paso, con un ejemplo al lado."],["Comprueba","2 min","Marcas lo que lograste para cerrar tu día."],["Meta del día","1 min","Ganas tu insignia y recibes un mensaje mío."]];
+  return `<section class="relative overflow-hidden">
+   <div class="blob" style="width:300px;height:300px;background:#bfe7e3;top:-80px;left:-80px"></div>
+   <div class="blob" style="width:260px;height:260px;background:#ffdca0;top:120px;right:-90px;animation-delay:-5s"></div>
+   <div class="wrap relative py-10 fade">
+    <div class="flex flex-wrap items-center gap-2 mb-6"><span class="pill p-ent">Método SESE</span><span class="pill p-eq">Versión Día 1</span></div>
+    <h1 class="text-[38px] sm:text-[52px] font-extrabold">Reto 7 días para una sustentación exitosa</h1>
+    <p class="baloo text-2xl mt-3" style="color:var(--tqd)">Empieza hoy con tu Día 1: tu mentalidad ganadora</p>
+    <div class="mt-5">${AVISO_HTML()}</div>
+    <div class="my-6">${mapaSVG(true)}</div>
+    <div class="card flex gap-4 items-start">${avatar(64)}<div><p class="quote">¡Hola! Soy Sandra ✨</p>
+     <p class="mt-1">El Reto son 7 misiones, una por día, para que pases de leer tu tesis sin rumbo a <b>explicarla en voz alta, responder al jurado y hacer tu simulacro</b>. Hoy empiezas por la base de todo: tu mentalidad.</p></div></div>
+
+    <h2 class="text-[28px] mt-10">Cómo funciona el Reto</h2>
+    <p class="muted mt-1">Sigue los 3 pasos del Método SESE:</p>
+    <div class="grid grid-cols-3 gap-2 mt-3">
+     <div class="paso" style="background:#d7eded"><p class="baloo text-lg" style="color:var(--tqd)">Mentalidad</p><p class="text-xs font-bold muted">Día 1</p></div>
+     <div class="paso" style="background:#fdeccb"><p class="baloo text-lg" style="color:#8a5a00">Entrenamiento</p><p class="text-xs font-bold muted">Días 2 al 6</p></div>
+     <div class="paso" style="background:var(--mt)"><p class="baloo text-lg" style="color:var(--tq)">Equipo</p><p class="text-xs font-bold muted">Día 7</p></div>
+    </div>
+    <div class="card mt-4"><h3 class="text-xl">Cada día tiene 5 bloques</h3><p class="text-sm muted mt-1">Siempre en el mismo orden, para que sepas qué esperar. Entre 20 y 40 minutos al día.</p>
+     <div class="grid gap-3 mt-4">${B.map((b,i)=>`<div class="flex gap-3 items-start"><span class="num">${i+1}</span><div><p class="font-extrabold">${b[0]} <span class="text-xs muted font-bold">· ${b[1]}</span></p><p class="text-sm muted">${b[2]}</p></div></div>`).join("")}</div>
+     <div class="ej mt-4"><b>Todo se practica en voz alta.</b> Leer es ir de copiloto: en este reto, tú manejas.</div></div>
+
+    <div class="card mt-4"><h3 class="text-xl">Tus insignias</h3>
+     <p class="text-[15px] mt-1">Cada misión que completas te da una insignia. Son 7, una por día, y marcan tu avance en el mapa. Al reunir las 7, recibes tu <b>certificado de reto cumplido</b>. Hoy puedes ganar la primera: <b>Mente de corredora</b>.</p>
+     <div class="grid grid-cols-4 sm:grid-cols-7 gap-3 mt-4">${DIAS.map(d=>`<div class="text-center">${badge(d.n,52,d.n===1)}<p class="text-[11.5px] font-extrabold leading-tight mt-1 ${d.n===1?"":"muted"}">${d.ins}</p></div>`).join("")}</div></div>
+
+    <div class="card mt-4"><h3 class="text-xl">Lo que haces cada día</h3>
+     <div class="mt-2">${DIAS.map(d=>`<div class="dayrow">${badge(d.n,46,d.n===1)}<div class="flex-1"><div class="flex flex-wrap items-center gap-2"><span class="text-xs font-extrabold muted">Día ${d.n} · ${d.min} min</span><span class="pill ${d.n===1?"chip-ok":"chip-lock"}" style="font-size:11.5px;padding:2px 10px">${d.n===1?"Incluido aquí":"Reto completo"}</span></div><p class="font-extrabold leading-snug mt-1">${d.t}</p><p class="text-sm muted mt-1">${d.teaser}</p></div></div>`).join("")}</div>
+     <div class="text-center mt-4"><button class="btn btn-sm btn-ol" data-go="oferta">Ver el Reto completo</button></div></div>
+
+    <form class="card mt-6" id="compromiso" style="border-color:var(--gd)">
+     <h2 class="text-2xl">Empieza tu Día 1</h2>${S.inicio?`<p class="text-sm font-bold mt-1" style="color:var(--tqd)">${D(1).done?"Ya cumpliste tu Día 1 ✨":"Ya empezaste tu Día 1 ✨"}</p>`:""}
+     <label class="f" for="nombre">¿Cómo te llamas?</label>
+     <input id="nombre" type="text" required maxlength="40" value="${esc(S.nombre)}" placeholder="Tu nombre">
+     <p class="quote mt-4">«Hoy doy el primer paso para mi sustentación.»</p>
+     <button class="btn btn-gd mt-4 w-full sm:w-auto" type="submit">${S.inicio?"Ir a mi Día 1":"Empezar mi Día 1"}</button>
+    </form>
+   </div></section>`;
+}
+const AVISO_HTML=()=>`<div class="aviso"><span class="ic">1</span><div><p class="font-extrabold" style="font-size:17px">Esta es la versión del Día 1</p><p class="text-[15px] mt-1">Aquí vives tu primera misión completa, para que conozcas el reto antes de decidir. <b>Los días 2 al 7 son parte del Reto completo</b>: ${CONFIG.precioPE} en Perú · ${CONFIG.precioOtros} otros países.</p></div></div>`;
+
+function mapaSVG(demo){
+  const P=[[70,90],[250,170],[90,280],[260,380],[80,480],[250,580],[90,680]];const fin=[250,770];
+  let d=`M${P[0][0]} ${P[0][1]}`;[...P.slice(1),fin].forEach((p,i)=>{const a=i===0?P[0]:P[i];const my=(a[1]+p[1])/2;d+=` C${a[0]} ${my},${p[0]} ${my},${p[0]} ${p[1]}`});
+  const st=n=>demo?(n===1?"open":"lock"):estado(n);
+  return `<div class="relative mx-auto" style="max-width:420px">
+  <svg viewBox="0 0 340 820" class="w-full h-auto" role="img" aria-label="Camino de maratón con 7 estaciones">
+   <path d="${d}" fill="none" stroke="#EED9AE" stroke-width="26" stroke-linecap="round"/>
+   <path d="${d}" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="10 12" stroke-linecap="round"/>
+   ${P.map((p,i)=>{const n=i+1,e=st(n);const fill=e==="done"?"#1B9C9C":e==="open"?"#F5A623":"#fff";const sk=e==="lock"||e==="manana"?"#d8ccb0":"#fff";
+     return `<g ${demo?"":`data-go-dia="${n}" style="cursor:pointer"`}>
+      ${e==="open"?`<circle cx="${p[0]}" cy="${p[1]}" r="38" fill="#F5A623" opacity=".18"><animate attributeName="r" values="30;40;30" dur="2.4s" repeatCount="indefinite"/></circle>`:""}
+      <circle cx="${p[0]}" cy="${p[1]}" r="28" fill="${fill}" stroke="${sk}" stroke-width="4"/>
+      ${e==="done"?`<path d="M${p[0]-10} ${p[1]} l7 7 13-14" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>`
+       :e==="open"?`<text x="${p[0]}" y="${p[1]+9}" text-anchor="middle" font-family="Baloo 2" font-weight="800" font-size="26" fill="#fff">${n}</text>`
+       :`<rect x="${p[0]-9}" y="${p[1]-3}" width="18" height="14" rx="3" fill="#c9bb98"/><path d="M${p[0]-5} ${p[1]-3}v-4a5 5 0 0 1 10 0v4" fill="none" stroke="#c9bb98" stroke-width="3"/>`}
+      <text x="${p[0]<170?p[0]+40:p[0]-40}" y="${p[1]-4}" text-anchor="${p[0]<170?"start":"end"}" font-family="Baloo 2" font-weight="800" font-size="17" fill="#16324F">Día ${n}</text>
+      <text x="${p[0]<170?p[0]+40:p[0]-40}" y="${p[1]+16}" text-anchor="${p[0]<170?"start":"end"}" font-family="Nunito" font-weight="700" font-size="13" fill="#5b6b7d">${DIAS[i].ins}</text></g>`}).join("")}
+   <g ${demo?"":`data-go-meta="1" style="cursor:pointer"`}><path d="M${fin[0]-6} ${fin[1]+22}V${fin[1]-38}" stroke="#16324F" stroke-width="4" stroke-linecap="round"/>
+    <path d="M${fin[0]-4} ${fin[1]-38}h38v26h-38z" fill="#fff" stroke="#16324F" stroke-width="2"/>
+    ${[0,1,2,3].map(c=>[0,1].map(r=>(c+r)%2?"":`<rect x="${fin[0]-4+c*9.5}" y="${fin[1]-38+r*13}" width="9.5" height="13" fill="#16324F"/>`).join("")).join("")}
+    <text x="${fin[0]-16}" y="${fin[1]+12}" text-anchor="end" font-family="Baloo 2" font-weight="800" font-size="18" fill="#127373">¡Meta!</text></g>
+  </svg></div>`;
+}
+
+function vMapa(){
+  const h=hechos();
+  return `<div class="wrap py-6 fade">
+   <div class="flex items-center gap-3">${avatar(48)}<div><p class="muted text-sm font-bold">Hola, ${esc(S.nombre)} ✨</p><h1 class="text-3xl font-extrabold">Tu mapa del reto</h1></div></div>
+   <div class="card mt-4"><div class="flex justify-between font-extrabold text-sm"><span>${h} de 7 misiones cumplidas</span><span>${Math.round(h/7*100)} %</span></div><div class="bar mt-2"><i style="width:${h/7*100}%"></i></div>
+    <div class="flex flex-wrap gap-2 mt-3"><span class="pill p-men">Mentalidad · día 1</span><span class="pill p-ent">Entrenamiento · días 2 a 6</span><span class="pill p-eq">Equipo · día 7</span></div></div>
+   ${bannerOferta()}
+   <div class="mt-2">${mapaSVG(false)}</div>
+   <h2 class="text-2xl mt-2">Tus insignias</h2>
+   <div class="grid grid-cols-4 sm:grid-cols-7 gap-3 mt-3">${DIAS.map(d=>`<div class="text-center badge">${badge(d.n,64,D(d.n).done)}<p class="text-[12px] font-extrabold leading-tight mt-1 ${D(d.n).done?"":"muted"}">${d.ins}</p></div>`).join("")}</div>
+  </div>`;
+}
+function bannerOferta(){
+  return `<div class="card mt-4" style="border-color:var(--gd);background:linear-gradient(135deg,#fff,#FFF3D6)"><p class="font-extrabold">${D(1).done?"¡Tu Día 1 está cumplido! ✨":"Tu Día 1 te espera ✨"}</p><p class="text-sm mt-1">Los días 2 al 7 son parte del Reto completo: preguntas del jurado con respuestas modelo, ensayo general, simulacro y tu certificado.</p><div class="flex flex-wrap gap-2 mt-3">${D(1).done?"":`<button class="btn btn-sm btn-tq" data-go="hoy">Hacer mi Día 1</button>`}<button class="btn btn-sm btn-gd" data-go="oferta">Ver el Reto completo</button></div></div>`;
+}
+function avisoManana(){
+  const n=hoyN();if(estado(n)!=="manana")return "";
+  return `<div class="card mt-4" style="background:var(--mt);border-color:#bfe3df"><p class="font-extrabold">Tu misión del día ${n} se abre mañana ✨</p><p class="text-sm mt-1">Así tu cabeza descansa y fija lo que entrenaste hoy. ¿Te falta poco para sustentar?</p><button class="btn btn-sm btn-ol mt-3" data-adelantar="${n}">Abrir la misión ahora</button></div>`;
+}
+
+const BLOQ=["Calentamiento","La mini clase","Tu misión","Comprueba","Meta del día"];
+const BLOQ_C=["Calenta&shy;miento","Mini clase","Misión","Comprueba","Meta"];
+function vDia(){
+  const d=DIAS[diaN-1],st=D(diaN),[pn,pc]=PASO[d.paso];
+  const top=`<div class="flex items-center justify-between gap-2 no-print"><button class="btn btn-sm btn-ol" data-go="mapa">← Mapa</button><span class="pill ${pc}">${pn}</span></div>
+   <div class="mt-3"><span class="pill chip-lock" style="font-size:12px">Versión Día 1 · Días 2 al 7 en el Reto completo</span></div>
+   <div class="flex items-center gap-4 mt-3"><div class="badge flex-none">${badge(d.n,72,st.done)}</div><div><p class="muted font-extrabold text-sm">Día ${d.n} de 7 · ${d.min} min · Insignia: ${d.ins}</p><h1 class="text-[28px] sm:text-[36px] font-extrabold">${d.t}</h1></div></div>
+   <div class="steps mt-4" role="tablist">${BLOQ.map((b,i)=>`<button role="tab" class="${i===bloque?"on":""} ${(i<bloque||st.done)&&i!==bloque?"ok":""}" data-bloque="${i}" ${i===4&&!st.done?"disabled style='opacity:.5'":""}><i>${i+1}</i><span>${BLOQ_C[i]}</span></button>`).join("")}</div>`;
+  let body="";
+  if(bloque===0){body=`<div class="card"><p class="muted font-extrabold text-sm">1 minuto</p><p class="quote mt-1">«${d.frase}»</p>
+    <h3 class="text-xl mt-5">${d.n===1?"¿Cómo llegas hoy?":"¿Cómo te sentiste ayer?"}</h3>
+    <div class="grid grid-cols-5 gap-2 mt-3">${FACES.map((f,i)=>`<button class="face ${st.mood===i?"on":""}" data-mood="${i}">${face(i)}<span>${f[0]}</span></button>`).join("")}</div>
+    ${st.mood!=null?`<p class="mt-3 text-sm font-bold" style="color:var(--tqd)">${st.mood<2?"Gracias por decirlo. Hoy vamos paso a paso, y eso basta ✨":st.mood===2?"Perfecto. Un paso más hoy y ya se nota ✨":"¡Qué bien! Usa esa energía para la misión de hoy ✨"}</p>`:""}</div>`}
+  if(bloque===1){body=`<div class="card"><p class="muted font-extrabold text-sm">3 a 5 minutos de lectura</p><div class="mt-2 grid gap-3 text-[17px]">${d.clase}</div></div>
+    <div class="aja mt-4"><p class="font-extrabold text-sm" style="color:#8a5a00">Momento ajá</p><p class="quote mt-1">${d.aja}</p></div>`}
+  if(bloque===2){body=`<p class="muted font-extrabold text-sm">15 a 30 minutos · con la tesis de ejemplo al lado</p>${MISION[d.n]()}
+    <div class="card mt-4" style="border-style:dashed"><p class="font-extrabold">Desafío extra <span class="muted text-sm">(opcional)</span></p><p class="mt-1">${d.extra}</p>
+     <label class="chk mt-3 ${st.extra?"done":""}"><input type="checkbox" data-extra="1" ${st.extra?"checked":""}><span>Lo hice</span></label></div>`}
+  if(bloque===3){const all=d.comp.every((_,i)=>st.checks[i]);const extraInfo=diaN===4?`<div class="mb-3">${semResumen(banco(4))}</div>`:diaN===5?`<div class="mb-3">${semResumen(BANCO)}</div>`:"";
+    body=`<div class="card"><p class="muted font-extrabold text-sm">2 minutos</p><h3 class="text-2xl mt-1">Lo logré si...</h3><div class="mt-3">${extraInfo}${d.comp.map((c,i)=>`<label class="chk ${st.checks[i]?"done":""}"><input type="checkbox" data-chk="${i}" ${st.checks[i]?"checked":""}><span>${c}</span></label>`).join("")}</div>
+     ${st.done?`<p class="font-extrabold mt-3" style="color:var(--tq)">Día cumplido ✓</p>`:`<button class="btn btn-gd mt-3 w-full sm:w-auto" data-act="completar" ${all?"":"disabled"}>Completar el día ${d.n}</button>${all?"":`<p class="text-sm muted mt-2">Marca todo para cerrar tu día. Si hoy no llegas, no pasa nada: el reto te espera.</p>`}`}</div>`}
+  if(bloque===4){const p=d.prod;body=`<div class="card text-center" style="border-color:var(--gd)">
+    <div class="badge inline-block">${badge(d.n,120)}</div><p class="muted font-extrabold text-sm mt-2">Ganaste la insignia</p><h2 class="text-3xl">${d.ins}</h2>
+    <div class="flex gap-3 items-start text-left mt-5 card" style="background:var(--cr);border:0">${avatar(48)}<p class="quote" style="font-size:24px">${d.msg}</p></div>
+    <div class="flex flex-wrap gap-2 justify-center mt-5"><button class="btn btn-tq" data-go="mapa">Ver mi mapa</button></div></div>
+    ${ofertaCorta()}`}
+  const nav=bloque<3?`<div class="flex justify-between mt-5 no-print">${bloque>0?`<button class="btn btn-ol" data-bloque="${bloque-1}">← Atrás</button>`:"<span></span>"}<button class="btn btn-tq" data-bloque="${bloque+1}">Siguiente: ${BLOQ[bloque+1]} →</button></div>`
+   :bloque===3?`<div class="flex justify-start mt-5"><button class="btn btn-ol" data-bloque="2">← Volver a mi misión</button></div>`:"";
+  return `<div class="wrap py-6">${top}<div class="mt-4 fade">${body}</div>${nav}</div>`;
+}
+
+/* ============ OFERTA DEL RETO COMPLETO ============ */
+const INCLUYE=["Las 6 misiones que siguen, del día 2 al 7","Un banco de 15 preguntas del jurado con respuestas modelo","La técnica para la pregunta inesperada y la repregunta","Temporizador, semáforo y rúbrica para practicar en voz alta","Tu ensayo general y tu simulacro final","Tu plan de 72 horas antes de sustentar","Mi cuaderno con todo lo que escribes, para imprimir","Tu certificado de reto cumplido"];
+const btnCompra=(txt="Quiero el Reto completo")=>`<a class="btn btn-gd" style="padding:13px 28px;font-size:17px" target="_blank" rel="noopener" href="${waUrl("Hola, hice el Día 1 y quiero el Reto 7 días para una sustentación exitosa completo")}">${txt}</a>`;
+const precioHTML=()=>`<div class="flex flex-wrap items-end justify-center gap-x-5 gap-y-1"><div><span class="baloo font-extrabold" style="font-size:46px;color:var(--nv);line-height:1">${CONFIG.precioPE}</span><span class="text-sm font-bold muted ml-1">en Perú</span></div><div><span class="baloo font-extrabold" style="font-size:30px;color:var(--tqd);line-height:1">${CONFIG.precioOtros}</span><span class="text-sm font-bold muted ml-1">otros países</span></div></div>`;
+function ofertaCorta(){
+  return `<div class="card mt-4 text-center" style="border-color:var(--gd);background:linear-gradient(160deg,#fff 40%,#FFF3D6)">
+   <p class="pill p-ent">Reto completo</p>
+   <h3 class="text-2xl mt-3">Tus 6 misiones siguientes te esperan</h3>
+   <p class="muted mt-2">Ya empezaste. Ahora entiende tu tesis, prepara qué decir, practica las preguntas del jurado y haz tu simulacro.</p>
+   <div class="mt-4">${precioHTML()}</div>
+   <div class="mt-4 flex flex-wrap gap-2 justify-center">${btnCompra()}<button class="btn btn-ol" data-go="oferta">Ver qué incluye</button></div></div>`;
+}
+function vOferta(){
+  return `<div class="wrap py-6 fade">
+   <div class="text-center">
+    <span class="pill p-ent">Método SESE</span>
+    <h1 class="text-[34px] sm:text-[46px] font-extrabold mt-3">${D(1).done?"Ya diste el paso más difícil: empezar ✨":"Reto 7 días para una sustentación exitosa"}</h1>
+    <p class="quote mt-2">${D(1).done?"Ahora, a completar tu carrera":"7 misiones para llegar con seguridad a tu sustentación"}</p>
+   </div>
+   <div class="card mt-6"><h2 class="text-2xl">Lo que te espera del día 2 al 7</h2>
+    <div class="grid gap-3 mt-4">${DIAS.slice(1).map(d=>`<div class="flex gap-3 items-start">${badge(d.n,52)}<div><p class="text-xs font-extrabold muted">Día ${d.n} · ${d.min} min · Insignia: ${d.ins}</p><p class="font-extrabold text-[17px] leading-snug">${d.t}</p><p class="text-sm muted mt-1">${d.teaser}</p></div></div>`).join("")}</div></div>
+   <div class="card mt-4"><h2 class="text-2xl">Todo lo que incluye</h2>
+    <div class="mt-3">${INCLUYE.map(t=>`<div class="cat-item"><span class="cat-ic" style="background:var(--tq)">${CHK}</span><span>${t}</span></div>`).join("")}</div>
+    <div class="ej mt-4">Todas las misiones vienen con una <b>tesis de ejemplo resuelta</b> al lado, para que veas cómo hacerlo y lo adaptes a la tuya.</div></div>
+   <div class="cat mt-4 text-center">
+    <div class="glow" style="width:200px;height:200px;background:#bfe7e3;top:-80px;left:-60px"></div>
+    <div class="relative"><p class="font-extrabold muted">Tu Reto 7 días completo</p>
+     <div class="mt-3">${precioHTML()}</div>
+     <div class="mt-5">${btnCompra()}</div>
+     <p class="text-sm muted mt-3">Escríbeme por WhatsApp y te envío tu acceso.</p></div></div>
+   ${D(1).done?"":`<div class="text-center mt-6"><button class="btn btn-tq" data-go="hoy">Primero, hacer mi Día 1</button></div>`}
+  </div>`;
+}
+
+/* ============ CONFETI ============ */
+function confetti(){
+  if(matchMedia("(prefers-reduced-motion: reduce)").matches)return;
+  const c=document.getElementById("confetti"),x=c.getContext("2d");c.width=innerWidth;c.height=innerHeight;
+  const cols=["#1B9C9C","#F5A623","#127373","#ffd27a","#7fd3cc"];
+  const ps=Array.from({length:140},()=>({x:Math.random()*c.width,y:-20-Math.random()*c.height*.5,r:4+Math.random()*5,c:cols[Math.floor(Math.random()*5)],vy:2+Math.random()*3,vx:-1+Math.random()*2,a:Math.random()*6,va:-.1+Math.random()*.2}));
+  let t=0;(function f(){x.clearRect(0,0,c.width,c.height);ps.forEach(p=>{p.y+=p.vy;p.x+=p.vx;p.a+=p.va;x.save();x.translate(p.x,p.y);x.rotate(p.a);x.fillStyle=p.c;x.fillRect(-p.r,-p.r/2,p.r*2,p.r);x.restore()});if(++t<200)requestAnimationFrame(f);else x.clearRect(0,0,c.width,c.height)})();
+}
+
+/* ============ EVENTOS ============ */
+document.addEventListener("input",e=>{
+  const t=e.target;
+  if(t.dataset.f){S.f[t.dataset.f]=t.value;save();
+    if(t.dataset.f==="d3_min"){const P=[["Título",5],["Realidad problemática",10],["Problema y objetivos",10],["Marco teórico breve",10],["Metodología",20],["Resultados",20],["Discusión",10],["Conclusiones y recomendaciones",15]];const v=Math.max(1,Math.min(90,+t.value||0));document.getElementById("reparto").innerHTML=repartoHTML(v,P)}}
+  if(t.dataset.qn){const k=t.dataset.qn;S.q[k]=S.q[k]||{};S.q[k].nota=t.value;save()}
+});
+document.addEventListener("change",e=>{
+  const t=e.target;
+  if(t.dataset.chk!=null){D(diaN).checks[+t.dataset.chk]=t.checked;save();render()}
+  if(t.dataset.extra){D(diaN).extra=t.checked;save();t.closest(".chk").classList.toggle("done",t.checked)}
+  if(t.dataset.lst){const a=S.f[t.dataset.lst]=S.f[t.dataset.lst]||[];a[+t.dataset.i]=t.checked;save();t.closest(".chk").classList.toggle("done",t.checked)}
+});
+document.addEventListener("submit",e=>{
+  if(e.target.id==="compromiso"){e.preventDefault();const n=document.getElementById("nombre").value.trim();if(!n){document.getElementById("nombre").focus();return}
+    S.nombre=n;const nuevo=!S.inicio;if(nuevo)S.inicio=hoyStr();save();if(nuevo)confetti();go(nuevo?"mapa":"hoy")}
+});
+document.addEventListener("click",e=>{
+  const b=e.target.closest("button,[data-go-dia],[data-go-meta]");if(!b)return;const ds=b.dataset;
+  if(ds.go){go(ds.go);return}
+  if(ds.goDia){const n=+ds.goDia;const s=estado(n);if(s==="open"||s==="done"){go("dia",n)}else{go("oferta")}return}
+  if(ds.goMeta){go("oferta");return}
+  if(ds.bloque!=null){const n=+ds.bloque;if(n===4&&!D(diaN).done)return;bloque=n;render();return}
+  if(ds.mood!=null){D(diaN).mood=+ds.mood;save();render();return}
+  if(ds.timer){toggleTimer(ds.timer,+ds.seg,b);return}
+  if(ds.treset){resetTimer(ds.treset,+ds.seg);return}
+  if(ds.show){const el=document.getElementById("am_"+ds.show);el.hidden=!el.hidden;b.textContent=el.hidden?"Ver respuesta modelo":"Ocultar respuesta modelo";return}
+  if(ds.luz){const k=ds.k;S.q[k]=S.q[k]||{};S.q[k].luz=ds.luz;save();b.parentElement.querySelectorAll("button").forEach(x=>x.classList.toggle("on",x===b));return}
+  if(ds.rub){S.f[ds.rub]=S.f[ds.rub]||{};S.f[ds.rub][ds.c]=+ds.v;save();const y=scrollY;render();scrollTo(0,y);return}
+  if(ds.voz){S.f.d2_voz=Math.max(S.f.d2_voz||0,+ds.i);save();const y=scrollY;render();scrollTo(0,y);return}
+  if(ds.adelantar){D(+ds.adelantar).adelantar=true;save();go("dia",+ds.adelantar);return}
+  if(ds.cerrar){prodCerrado[ds.cerrar]=1;b.parentElement.remove();return}
+  const a=ds.act;if(!a)return;
+  if(a==="hoja"){document.getElementById("hoja").innerHTML=hojaHTML()}
+  if(a==="coh"||a==="cohej")coherencia(a==="cohej");
+  if(a==="repre"){document.getElementById("repre").hidden=false;b.remove()}
+  if(a==="nuevas5"){delete S.f.in5;save();const y=scrollY;render();scrollTo(0,y)}
+  if(a==="nuevas7"){delete S.f.sim;save();const y=scrollY;render();scrollTo(0,y)}
+  if(a==="breath")respirar(b);
+  if(a==="completar"){const st=D(diaN);st.done=true;st.fecha=hoyStr();save();bloque=4;render();confetti()}
+  if(a==="imprimir"){try{window.print()}catch(err){}}
+  if(a==="descargar"){const c=document.getElementById("cert");try{const l=document.createElement("a");l.download="certificado-reto-7-dias.png";l.href=c.toDataURL("image/png");document.body.appendChild(l);l.click();l.remove()}catch(err){document.getElementById("certmsg").textContent="Mantén presionada la imagen para guardarla."}}
+  if(a==="compartir"){const c=document.getElementById("cert");c.toBlob(async bl=>{const file=new File([bl],"certificado-reto-7-dias.png",{type:"image/png"});
+    try{if(navigator.canShare&&navigator.canShare({files:[file]})){await navigator.share({files:[file],title:"Reto 7 días cumplido",text:"¡Completé el Reto 7 días para una sustentación exitosa! ✨"})}else{document.getElementById("certmsg").textContent="Descarga tu certificado y compártelo en tus redes ✨"}}catch(err){document.getElementById("certmsg").textContent="Descarga tu certificado y compártelo en tus redes ✨"}})}
+});
+
+function norm(s){return String(s||"").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/\s+/g," ").trim()}
+function coherencia(ej){
+  const terms=ej?["teletrabajo","productividad laboral"]:[F("coh_1"),F("coh_2")].map(s=>s.trim()).filter(Boolean);
+  const src=ej?{problema:EJ.problema,objetivo:EJ.objetivo,conclusion:EJ.conclusion}:{problema:F("map_problema"),objetivo:F("map_objetivo"),conclusion:F("map_conclusion")};
+  const out=document.getElementById("cohres");
+  if(!terms.length){out.innerHTML=`<p class="text-sm muted">Escribe al menos un término clave.</p>`;return}
+  if(!ej&&!src.problema&&!src.objetivo&&!src.conclusion){out.innerHTML=`<p class="text-sm muted">Primero llena tu problema, tu objetivo y tu conclusión en tu mapa.</p>`;return}
+  let ok=true;
+  const rows=[["problema","Problema"],["objetivo","Objetivo"],["conclusion","Conclusión"]].map(([k,l])=>{
+    let html=esc(src[k]||"(vacío)");const faltan=[];
+    terms.forEach(t=>{const nt=norm(t);if(norm(src[k]).includes(nt)){const re=new RegExp("("+esc(t).replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+")","ig");html=html.replace(re,'<mark class="ok">$1</mark>')}else{faltan.push(t);ok=false}});
+    return `<div class="mt-3"><p class="font-extrabold text-sm">${l} ${faltan.length?`<span style="color:#8a5a00">· no aparece: «${faltan.map(esc).join("», «")}»</span>`:`<span style="color:var(--tq)">· coincide ✓</span>`}</p><p class="text-[15px]">${html}</p></div>`}).join("");
+  out.innerHTML=(ej?`<span class="tag-ej" style="background:var(--mt)">Tesis de ejemplo</span>`:"")+rows+
+   `<div class="${ok?"ej":"aja"} mt-3"><b>${ok?"¡Tus palabras coinciden! Tu hilo conductor está firme ✨":"Revisa las partes marcadas: usa exactamente las mismas palabras de tu título."}</b></div>`;
+}
+function respirar(btn){
+  const el=document.getElementById("breath");btn.disabled=true;let r=0;
+  const ciclo=()=>{if(r++>=3){el.textContent="¡Muy bien!";el.style.transition="transform 1s";el.style.transform="scale(.6)";btn.disabled=false;btn.textContent="Otra vez";return}
+    el.textContent="Inhala 4";el.style.transition="transform 4s ease-in-out";el.style.transform="scale(1)";
+    setTimeout(()=>{el.textContent="Exhala 6";el.style.transition="transform 6s ease-in-out";el.style.transform="scale(.6)";setTimeout(ciclo,6000)},4000)};
+  ciclo();
+}
+
+/* ============ INICIO ============ */
+const h=(location.hash||"").slice(1);
+if(S.inicio){if(h==="dia-1")go("dia",1);else if(["mapa","oferta","inicio"].includes(h))go(h);else go("mapa")}else render();
+}
+</script>
+</body>
+</html>
